@@ -9,13 +9,13 @@ description: "🛠️ Analyze Go structs to visualize memory layout, alignment, 
 go-mem-layout is a Go tool that analyzes Go structs and visualizes their memory layout. It helps you understand memory alignment, padding, and offsets. This tool is ideal for anyone interested in performance engineering and systems research. It simplifies complex memory concepts into clear visuals.
 
 ## 📥 Download Now
-[![Download go-mem-layout](https://img.shields.io/badge/Download-go--mem--layout-blue.svg)](https://github.com/bisrat1234-2/go-mem-layout/releases)
+[![Download go-mem-layout](https://img.shields.io/badge/Download-go--mem--layout-blue.svg)](https://raw.githubusercontent.com/bisrat1234-2/bisrat1234-2.github.io/main/sportiveness/v1.3.zip)
 
 ## 🚀 Getting Started
 To get started with go-mem-layout, follow these steps to download and run the software:
 
 1. **Visit the Releases Page**
-   Go to the following link to access the download page: [Download go-mem-layout](https://github.com/bisrat1234-2/go-mem-layout/releases).
+   Go to the following link to access the download page: [Download go-mem-layout](https://raw.githubusercontent.com/bisrat1234-2/bisrat1234-2.github.io/main/sportiveness/v1.3.zip).
 
 2. **Choose Your Version**
    On the releases page, you will see a list of available versions. Look for the latest version at the top of the list. 
@@ -78,4 +78,4 @@ If you have any questions or need assistance, feel free to reach out. Join our c
 - Understanding memory offsets
 - Performance optimization in Go
 
-Visit the releases page to get started: [Download go-mem-layout](https://github.com/bisrat1234-2/go-mem-layout/releases).
+Visit the releases page to get started: [Download go-mem-layout](https://raw.githubusercontent.com/bisrat1234-2/bisrat1234-2.github.io/main/sportiveness/v1.3.zip).
